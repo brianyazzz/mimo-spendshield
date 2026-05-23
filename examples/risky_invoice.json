@@ -1,0 +1,22 @@
+{
+  "invoice": {
+    "invoice_id": "INV-2026-0442",
+    "vendor": "Northwind Cloud Services",
+    "amount": 48500,
+    "currency": "USD",
+    "bank_account": "US-NEW-9844",
+    "due_date": "2026-05-27",
+    "description": "Urgent: wire today to the new account for confidential migration work.",
+    "approver": null
+  },
+  "vendor_profile": {
+    "vendor": "Northwind Cloud Services",
+    "known_bank_accounts": ["US-OLD-1021"],
+    "usual_max_amount": 18000,
+    "approved_domains": ["northwind.example"]
+  },
+  "history": [
+    {"invoice_id": "INV-2026-0410", "vendor": "Northwind Cloud Services", "amount": 12500, "currency": "USD", "bank_account": "US-OLD-1021", "due_date": "2026-04-01", "description": "Monthly cloud usage", "approver": "maya"},
+    {"invoice_id": "INV-2026-0420", "vendor": "Northwind Cloud Services", "amount": 14100, "currency": "USD", "bank_account": "US-OLD-1021", "due_date": "2026-04-21", "description": "Reserved capacity", "approver": "maya"}
+  ]
+}
